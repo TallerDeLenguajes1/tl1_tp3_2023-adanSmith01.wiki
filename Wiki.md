@@ -1,4 +1,3 @@
-# Wiki 
 La Wiki es una sección que tiene todo repositorio en Github en donde se puede alojar documentación, notas y cualquier otro tipo de información
 adicional para un proyecto alojado en Github. Si bien, con el archivo README también puedes añadir información relacionada a un proyecto, pero el
 sentido de ese archivo es proporcionar una síntesis del proyecto. Con la Wiki, puedes añadir características adicionales sobre el proyecto alojado, hacer
