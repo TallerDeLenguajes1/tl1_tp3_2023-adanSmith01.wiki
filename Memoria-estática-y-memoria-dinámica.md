@@ -21,6 +21,6 @@ Para entender un poco más sobre estos dos tipos de memoria, aquí se muestran o
 🔴 **Memoria dinámica**: Esas mismas estructuras de datos, dependiendo de la implementación realizada, pueden ser fáciles o difíciles de manejar.
 
 ***
-🔴 **Memoria estática**: La gran mayoría de objetos o variables estáticas (como algunas estructuras de datos) se ubican en el segmento de datos.
+🔴 **Memoria estática**: La gran mayoría de objetos o variables estáticas (como algunas estructuras de datos) se ubican en el Segmento de Datos.
 
 🔴 **Memoria dinámica**: Tiene dos espacios de trabajo. Por un lado, tiene una zona llamada HEAP, donde se encuentran reservadas las variables dinámicas, por otro lado, para almacenar las funciones y variables locales, tiene un segmento que se conoce como STACK (PILA).
