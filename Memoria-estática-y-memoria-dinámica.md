@@ -16,10 +16,9 @@ Para entender un poco más sobre estos dos tipos de memoria, aquí se muestran o
 
 ***
 
-🔴 **Memoria estática**: Hablando de estructuras de datos dimensionales, no es posible aumentar su tamaño en tiempo de ejecución.
+🔴 **Memoria estática**: Hablando de estructuras de datos dimensionales (como vectores, matrices, árboles), es más conveniente trabajar en esta memoria, debido a la ubicación fija de sus elementos.
 
-🔴 **Memoria dinámica**: Al sistema operativo se le solicita tanto la reserva dinámica como también el querer aumentar más el espacio si así se desea
-en tiempo de ejecución.
+🔴 **Memoria dinámica**: Esas mismas estructuras de datos, dependiendo de la implementación realizada, pueden ser fáciles o difíciles de manejar.
 
 ***
 🔴 **Memoria estática**: La gran mayoría de objetos o variables estáticas (como algunas estructuras de datos y funciones) se ubican en la Pila (STACK).
