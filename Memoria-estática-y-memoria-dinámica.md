@@ -1,1 +1,25 @@
-hola
+La memoria está divida en dos partes: una estática y otra dinámica, **pero ¿qué diferencias se pueden encontrar en ambas?** 
+
+La memoria estática es la parte de la memoria dedicada a realizar el almacenamiento de variables, de algunas estructuras de datos y de otros objetos que no necesitan (o deben) ser modificados en el tiempo de ejecución de un programa. Por el contrario, la memoria dinámica es otra parte de la memoria que realiza un manejo dinámico de ciertas variables de un programa. Este tipo de memoria solicita un espacio para la/s variable/s de un programa cuyo tamaño o valor puede variar en tiempo de ejecución y que, en comparación a la memoria estática, se pueden liberar de la memoria (esto último lo debe hacer el programador/a).
+
+Para entender un poco más sobre estos dos tipos de memoria, aquí se muestran otras diferencias a tomar en cuenta:
+
+🔴 **Memoria estática**: Es más veloz en el acceso a los datos.
+
+🔴 **Memoria dinámica**: El acceso a la información es lento.
+
+***
+
+🔴 **Memoria dinámica**: Se reserva cuando se desconoce el tamaño de la variable a considerar.
+
+🔴 **Memoria estática**: Se debe declarar previamente el tipo de dato de la variable para definir su reserva.
+
+***
+
+🔴 **Memoria estática**: Hablando de estructuras de datos dimensionales, no es posible aumentar su tamaño en tiempo de ejecución.
+🔴 **Memoria dinámica**: Al sistema operativo se le solicita tanto la reserva dinámica como también el querer aumentar más el espacio si así se desea
+en tiempo de ejecución.
+
+***
+🔴 **Memoria estática**: La gran mayoría de objetos o variables estáticas (como algunas estructuras de datos y funciones) se ubican en la Pila (STACK)
+🔴 **Memoria dinámica**: Las reservas de memoria dinámica se ubican en una zona llamada HEAP.
